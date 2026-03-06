@@ -1,0 +1,102 @@
+{
+  "client_id": "client_abc123",
+  "batch_id": "batch_20260304_linkedin_trends_001",
+  "generated_at": "2026-03-04T03:00:00Z",
+  "research_context": {
+    "trends_found": [
+      {
+        "source": "forbes",
+        "topic": "agentic AI for small business",
+        "relevance_score": 0.84,
+        "summary": "Coverage emphasizes shift from simple chatbots to workflow-running agentic AI in 2026."
+      },
+      {
+        "source": "linkedin_stats_reports",
+        "topic": "linkedin active user and business demand",
+        "relevance_score": 0.81,
+        "summary": "Multiple industry stat roundups continue to frame LinkedIn as a high-value B2B demand channel."
+      }
+    ],
+    "competitor_signals": [
+      {
+        "competitor": "generic AI automation competitors",
+        "signal_type": "positioning_pattern",
+        "summary": "Common messaging focuses on replacing assistants; opportunity exists for performance-intelligence and workflow-system positioning.",
+        "source_url": "https://www.reinventing.ai/linkedin-trends-saas-app"
+      }
+    ],
+    "audience_signals": [
+      {
+        "source": "reddit_smallbusiness",
+        "signal": "Founders repeatedly report content creation and LinkedIn activity as high-effort, low-consistency processes.",
+        "opportunity": "Position LinkedIn Trends SaaS as a system that reduces time waste while improving relevance and consistency."
+      }
+    ]
+  },
+  "ad_variations": [
+    {
+      "variation_id": "var_001",
+      "platform": "facebook",
+      "angle": "Outcome-first: stop guessing what to post",
+      "reasoning": "Audience pain is wasted effort on content that does not convert. Product positions as trend intelligence + execution workflow.",
+      "headline": "Stop Guessing LinkedIn Content. Start Using Trend Intelligence.",
+      "body_copy": "Your next pipeline opportunity is already hiding in your niche trends. The LinkedIn Trends SaaS helps you monitor influencers, detect breakout topics, and ship content around what is already working.",
+      "cta": "Watch the Training",
+      "image_prompt": "Professional SaaS marketing visual, 1.91:1 composition. Subject: founder at desk looking at analytics dashboard with rising trend lines and influencer cards. Layout guidance: place main subject on left third, leave clean negative space on right third for optional copy overlay. Mood: confident and focused. Style: cinematic corporate photography with realistic lighting. Color direction: deep navy background, electric blue accents, warm skin tones for contrast. Include laptop + secondary screen depth layers. No embedded text, no logos, no watermark.",
+      "image_style": "corporate_photography",
+      "image_dimensions": {
+        "width": 1200,
+        "height": 628,
+        "aspect_ratio": "1.91:1"
+      },
+      "targeting_notes": "Founders, marketers, consultants; interests: LinkedIn marketing, B2B lead gen, marketing automation.",
+      "estimated_hook_strength": "high",
+      "tags": ["outcome_first", "time_savings", "trend_intelligence"]
+    },
+    {
+      "variation_id": "var_002",
+      "platform": "instagram",
+      "angle": "Before/after execution system",
+      "reasoning": "High engagement pain points around manual content workflows map well to a visual before/after transformation ad.",
+      "headline": "From Content Chaos to Daily Signal Clarity",
+      "body_copy": "Manual scrolling. Random posting. Inconsistent results. This training shows how to turn LinkedIn trends and influencer monitoring into a repeatable SaaS workflow you can deploy in days.",
+      "cta": "See the Build",
+      "image_prompt": "Square 1:1 ad creative. Split-scene composition: left side shows cluttered sticky notes and overwhelmed marketer; right side shows clean dashboard with organized trend cards and scheduled content queue. Layout guidance: strong center split line, keep faces and key objects in middle 70%, leave top margin clean for optional text. Mood: relief + momentum. Style: realistic lifestyle photography with subtle UI overlays. Color direction: left side muted gray/amber stress tones, right side bright blue/teal clarity tones. Add depth with shallow DOF. No embedded text, logos, or watermark.",
+      "image_style": "lifestyle_photo_realistic",
+      "image_dimensions": {
+        "width": 1080,
+        "height": 1080,
+        "aspect_ratio": "1:1"
+      },
+      "targeting_notes": "Freelancers, solo marketers, small teams; interests: content marketing, social media strategy, productivity.",
+      "estimated_hook_strength": "high",
+      "tags": ["before_after", "pain_to_solution", "systemization"]
+    },
+    {
+      "variation_id": "var_003",
+      "platform": "linkedin",
+      "angle": "Authority + monetization",
+      "reasoning": "Target buyers care about creating productized services and monetizable systems, not just posting more often.",
+      "headline": "Build a LinkedIn Intelligence SaaS You Can Sell",
+      "body_copy": "This is not another content hack. It is a full workflow for tracking niche trends, monitoring influencers, and packaging insights into a SaaS or done-for-you service clients will pay for.",
+      "cta": "Join Session",
+      "image_prompt": "LinkedIn horizontal 1.91:1 creative. Subject: consultant presenting trend dashboard to client on large monitor in modern office. Layout guidance: presenter on right third, monitor on left/middle thirds, maintain clear negative space in upper-left quadrant for optional ad headline. Mood: authority and strategic clarity. Style: premium business photography, realistic, high dynamic range. Color direction: navy base with cyan highlights and neutral skin tones. Include subtle depth with background blur and conference room context. No text/logo/watermark.",
+      "image_style": "corporate_photography",
+      "image_dimensions": {
+        "width": 1200,
+        "height": 627,
+        "aspect_ratio": "1.91:1"
+      },
+      "targeting_notes": "B2B consultants, agency owners, growth leaders at 5-200 person companies.",
+      "estimated_hook_strength": "medium_high",
+      "tags": ["authority", "monetization", "b2b"]
+    }
+  ],
+  "generation_metadata": {
+    "model_used": "anthropic/claude-sonnet-4-20250514",
+    "research_sources_checked": 6,
+    "total_variations_generated": 3,
+    "client_preferences_applied": true,
+    "feedback_from_previous_batches_incorporated": true
+  }
+}

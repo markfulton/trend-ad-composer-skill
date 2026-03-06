@@ -1,0 +1,18 @@
+{
+  "client_id": "client_abc123",
+  "batch_id": "batch_20260307_001",
+  "generated_at": "2026-03-07T06:00:00Z",
+  "research_context": {
+    "trends_found": [],
+    "competitor_signals": [],
+    "audience_signals": []
+  },
+  "ad_variations": [],
+  "generation_metadata": {
+    "model_used": "anthropic/claude-sonnet-4-20250514",
+    "research_sources_checked": 0,
+    "total_variations_generated": 0,
+    "client_preferences_applied": true,
+    "feedback_from_previous_batches_incorporated": true
+  }
+}
